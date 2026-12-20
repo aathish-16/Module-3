@@ -14,7 +14,12 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+
+<img width="638" height="326" alt="m3 2" src="https://github.com/user-attachments/assets/c584566a-be4a-440f-815a-88f97d9b0bdf" />
+
+
 ## Output
+<img width="407" height="170" alt="m3 2o" src="https://github.com/user-attachments/assets/9155a8d8-a0b6-453b-971b-f1a30a7ffd1c" />
 
 ## Result
+Successfully wrote a Python program that filters out and returns all elements from a list **that do not contain the letter `'e'`**, using **regular expressions (regex)**.
